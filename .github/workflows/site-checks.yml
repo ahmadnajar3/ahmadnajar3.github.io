@@ -1,0 +1,33 @@
+# Checks the public HONEY website after every change (push, pull request, or by hand from the Actions tab).
+# It only reads the files: it never publishes, deploys or changes the repository.
+# Source: tools/deploy/site-checks.yml in the HONEY project; «نشر أونلاين» copies it here.
+name: site-checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Check pages, links, data, sitemap and JavaScript
+        run: python tools/check_site.py --require-node

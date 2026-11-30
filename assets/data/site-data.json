@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-25 14:12",
+ "generated": "2026-11-30 15:38",
  "brand": {
   "name": "Honey",
   "name_caps": "HONEY",
@@ -69,8 +69,7 @@
    "tagline_ar": "شوكولا ومعجنات وحلو عربي بلمسة من الدفء والضيافة",
    "tagline_status": "suggested — edit freely",
    "publish_repo": "https://github.com/ahmadnajar3/ahmadnajar3.github.io.git",
-   "google_verification": "joTu-1kPvwkNgT8I2wh-SmR8HZzsGGtP9obK47H_sYU",
-   "telemetry": false
+   "google_verification": "joTu-1kPvwkNgT8I2wh-SmR8HZzsGGtP9obK47H_sYU"
   },
   "share": {
    "message_ar": "كتالوج حلويات HONEY: شوكولا، معجنات، وحلو عربي. تصفّحه من هنا:"
@@ -149,6 +148,10 @@
      "jpg": "assets/img/products/web/CHOC-001.jpg",
      "webp": "assets/img/products/web/CHOC-001.webp",
      "avif": "assets/img/products/web/CHOC-001.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-001.avif",
+     "webp": "assets/img/products/mid/CHOC-001.webp"
     }
    },
    "gallery": [],
@@ -172,6 +175,10 @@
      "jpg": "assets/img/products/web/CHOC-002.jpg",
      "webp": "assets/img/products/web/CHOC-002.webp",
      "avif": "assets/img/products/web/CHOC-002.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-002.avif",
+     "webp": "assets/img/products/mid/CHOC-002.webp"
     }
    },
    "gallery": [],
@@ -195,6 +202,10 @@
      "jpg": "assets/img/products/web/CHOC-003.jpg",
      "webp": "assets/img/products/web/CHOC-003.webp",
      "avif": "assets/img/products/web/CHOC-003.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-003.avif",
+     "webp": "assets/img/products/mid/CHOC-003.webp"
     }
    },
    "gallery": [],
@@ -218,6 +229,10 @@
      "jpg": "assets/img/products/web/CHOC-004.jpg",
      "webp": "assets/img/products/web/CHOC-004.webp",
      "avif": "assets/img/products/web/CHOC-004.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-004.avif",
+     "webp": "assets/img/products/mid/CHOC-004.webp"
     }
    },
    "gallery": [],
@@ -241,6 +256,10 @@
      "jpg": "assets/img/products/web/CHOC-005.jpg",
      "webp": "assets/img/products/web/CHOC-005.webp",
      "avif": "assets/img/products/web/CHOC-005.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-005.avif",
+     "webp": "assets/img/products/mid/CHOC-005.webp"
     }
    },
    "gallery": [],
@@ -264,6 +283,10 @@
      "jpg": "assets/img/products/web/CHOC-006.jpg",
      "webp": "assets/img/products/web/CHOC-006.webp",
      "avif": "assets/img/products/web/CHOC-006.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-006.avif",
+     "webp": "assets/img/products/mid/CHOC-006.webp"
     }
    },
    "gallery": [],
@@ -287,6 +310,10 @@
      "jpg": "assets/img/products/web/CHOC-007.jpg",
      "webp": "assets/img/products/web/CHOC-007.webp",
      "avif": "assets/img/products/web/CHOC-007.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-007.avif",
+     "webp": "assets/img/products/mid/CHOC-007.webp"
     }
    },
    "gallery": [],
@@ -310,6 +337,10 @@
      "jpg": "assets/img/products/web/CHOC-008.jpg",
      "webp": "assets/img/products/web/CHOC-008.webp",
      "avif": "assets/img/products/web/CHOC-008.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-008.avif",
+     "webp": "assets/img/products/mid/CHOC-008.webp"
     }
    },
    "gallery": [],
@@ -333,6 +364,10 @@
      "jpg": "assets/img/products/web/CHOC-009.jpg",
      "webp": "assets/img/products/web/CHOC-009.webp",
      "avif": "assets/img/products/web/CHOC-009.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-009.avif",
+     "webp": "assets/img/products/mid/CHOC-009.webp"
     }
    },
    "gallery": [],
@@ -356,6 +391,10 @@
      "jpg": "assets/img/products/web/CHOC-010.jpg",
      "webp": "assets/img/products/web/CHOC-010.webp",
      "avif": "assets/img/products/web/CHOC-010.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-010.avif",
+     "webp": "assets/img/products/mid/CHOC-010.webp"
     }
    },
    "gallery": [],
@@ -379,6 +418,10 @@
      "jpg": "assets/img/products/web/CHOC-011.jpg",
      "webp": "assets/img/products/web/CHOC-011.webp",
      "avif": "assets/img/products/web/CHOC-011.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-011.avif",
+     "webp": "assets/img/products/mid/CHOC-011.webp"
     }
    },
    "gallery": [],
@@ -402,6 +445,10 @@
      "jpg": "assets/img/products/web/CHOC-012.jpg",
      "webp": "assets/img/products/web/CHOC-012.webp",
      "avif": "assets/img/products/web/CHOC-012.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-012.avif",
+     "webp": "assets/img/products/mid/CHOC-012.webp"
     }
    },
    "gallery": [],
@@ -425,6 +472,10 @@
      "jpg": "assets/img/products/web/CHOC-013.jpg",
      "webp": "assets/img/products/web/CHOC-013.webp",
      "avif": "assets/img/products/web/CHOC-013.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-013.avif",
+     "webp": "assets/img/products/mid/CHOC-013.webp"
     }
    },
    "gallery": [],
@@ -448,6 +499,10 @@
      "jpg": "assets/img/products/web/CHOC-014.jpg",
      "webp": "assets/img/products/web/CHOC-014.webp",
      "avif": "assets/img/products/web/CHOC-014.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-014.avif",
+     "webp": "assets/img/products/mid/CHOC-014.webp"
     }
    },
    "gallery": [],
@@ -471,6 +526,10 @@
      "jpg": "assets/img/products/web/CHOC-015.jpg",
      "webp": "assets/img/products/web/CHOC-015.webp",
      "avif": "assets/img/products/web/CHOC-015.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-015.avif",
+     "webp": "assets/img/products/mid/CHOC-015.webp"
     }
    },
    "gallery": [],
@@ -494,6 +553,10 @@
      "jpg": "assets/img/products/web/CHOC-016.jpg",
      "webp": "assets/img/products/web/CHOC-016.webp",
      "avif": "assets/img/products/web/CHOC-016.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-016.avif",
+     "webp": "assets/img/products/mid/CHOC-016.webp"
     }
    },
    "gallery": [],
@@ -517,6 +580,10 @@
      "jpg": "assets/img/products/web/CHOC-017.jpg",
      "webp": "assets/img/products/web/CHOC-017.webp",
      "avif": "assets/img/products/web/CHOC-017.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-017.avif",
+     "webp": "assets/img/products/mid/CHOC-017.webp"
     }
    },
    "gallery": [],
@@ -540,6 +607,10 @@
      "jpg": "assets/img/products/web/CHOC-019.jpg",
      "webp": "assets/img/products/web/CHOC-019.webp",
      "avif": "assets/img/products/web/CHOC-019.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-019.avif",
+     "webp": "assets/img/products/mid/CHOC-019.webp"
     }
    },
    "gallery": [],
@@ -563,6 +634,10 @@
      "jpg": "assets/img/products/web/CHOC-020.jpg",
      "webp": "assets/img/products/web/CHOC-020.webp",
      "avif": "assets/img/products/web/CHOC-020.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-020.avif",
+     "webp": "assets/img/products/mid/CHOC-020.webp"
     }
    },
    "gallery": [],
@@ -586,6 +661,10 @@
      "jpg": "assets/img/products/web/CHOC-021.jpg",
      "webp": "assets/img/products/web/CHOC-021.webp",
      "avif": "assets/img/products/web/CHOC-021.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-021.avif",
+     "webp": "assets/img/products/mid/CHOC-021.webp"
     }
    },
    "gallery": [],
@@ -609,6 +688,10 @@
      "jpg": "assets/img/products/web/CHOC-029.jpg",
      "webp": "assets/img/products/web/CHOC-029.webp",
      "avif": "assets/img/products/web/CHOC-029.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-029.avif",
+     "webp": "assets/img/products/mid/CHOC-029.webp"
     }
    },
    "gallery": [],
@@ -638,6 +721,10 @@
      "jpg": "assets/img/products/web/CHOC-030.jpg",
      "webp": "assets/img/products/web/CHOC-030.webp",
      "avif": "assets/img/products/web/CHOC-030.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-030.avif",
+     "webp": "assets/img/products/mid/CHOC-030.webp"
     }
    },
    "gallery": [],
@@ -667,6 +754,10 @@
      "jpg": "assets/img/products/web/CHOC-031.jpg",
      "webp": "assets/img/products/web/CHOC-031.webp",
      "avif": "assets/img/products/web/CHOC-031.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-031.avif",
+     "webp": "assets/img/products/mid/CHOC-031.webp"
     }
    },
    "gallery": [],
@@ -696,6 +787,10 @@
      "jpg": "assets/img/products/web/CHOC-028.jpg",
      "webp": "assets/img/products/web/CHOC-028.webp",
      "avif": "assets/img/products/web/CHOC-028.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-028.avif",
+     "webp": "assets/img/products/mid/CHOC-028.webp"
     }
    },
    "gallery": [],
@@ -725,6 +820,10 @@
      "jpg": "assets/img/products/web/CHOC-024.jpg",
      "webp": "assets/img/products/web/CHOC-024.webp",
      "avif": "assets/img/products/web/CHOC-024.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-024.avif",
+     "webp": "assets/img/products/mid/CHOC-024.webp"
     }
    },
    "gallery": [],
@@ -754,6 +853,10 @@
      "jpg": "assets/img/products/web/CHOC-022.jpg",
      "webp": "assets/img/products/web/CHOC-022.webp",
      "avif": "assets/img/products/web/CHOC-022.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-022.avif",
+     "webp": "assets/img/products/mid/CHOC-022.webp"
     }
    },
    "gallery": [],
@@ -783,6 +886,10 @@
      "jpg": "assets/img/products/web/CHOC-023.jpg",
      "webp": "assets/img/products/web/CHOC-023.webp",
      "avif": "assets/img/products/web/CHOC-023.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-023.avif",
+     "webp": "assets/img/products/mid/CHOC-023.webp"
     }
    },
    "gallery": [],
@@ -812,6 +919,10 @@
      "jpg": "assets/img/products/web/CHOC-025.jpg",
      "webp": "assets/img/products/web/CHOC-025.webp",
      "avif": "assets/img/products/web/CHOC-025.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-025.avif",
+     "webp": "assets/img/products/mid/CHOC-025.webp"
     }
    },
    "gallery": [],
@@ -841,6 +952,10 @@
      "jpg": "assets/img/products/web/CHOC-026.jpg",
      "webp": "assets/img/products/web/CHOC-026.webp",
      "avif": "assets/img/products/web/CHOC-026.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-026.avif",
+     "webp": "assets/img/products/mid/CHOC-026.webp"
     }
    },
    "gallery": [],
@@ -870,6 +985,10 @@
      "jpg": "assets/img/products/web/CHOC-027.jpg",
      "webp": "assets/img/products/web/CHOC-027.webp",
      "avif": "assets/img/products/web/CHOC-027.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-027.avif",
+     "webp": "assets/img/products/mid/CHOC-027.webp"
     }
    },
    "gallery": [],
@@ -899,6 +1018,10 @@
      "jpg": "assets/img/products/web/CHOC-032.jpg",
      "webp": "assets/img/products/web/CHOC-032.webp",
      "avif": "assets/img/products/web/CHOC-032.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-032.avif",
+     "webp": "assets/img/products/mid/CHOC-032.webp"
     }
    },
    "gallery": [],
@@ -922,6 +1045,10 @@
      "jpg": "assets/img/products/web/PAST-001.jpg",
      "webp": "assets/img/products/web/PAST-001.webp",
      "avif": "assets/img/products/web/PAST-001.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/PAST-001.avif",
+     "webp": "assets/img/products/mid/PAST-001.webp"
     }
    },
    "gallery": [],
@@ -945,6 +1072,10 @@
      "jpg": "assets/img/products/web/PAST-002.jpg",
      "webp": "assets/img/products/web/PAST-002.webp",
      "avif": "assets/img/products/web/PAST-002.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/PAST-002.avif",
+     "webp": "assets/img/products/mid/PAST-002.webp"
     }
    },
    "gallery": [],
@@ -968,6 +1099,10 @@
      "jpg": "assets/img/products/web/PAST-003.jpg",
      "webp": "assets/img/products/web/PAST-003.webp",
      "avif": "assets/img/products/web/PAST-003.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/PAST-003.avif",
+     "webp": "assets/img/products/mid/PAST-003.webp"
     }
    },
    "gallery": [],
@@ -991,6 +1126,10 @@
      "jpg": "assets/img/products/web/PAST-004.jpg",
      "webp": "assets/img/products/web/PAST-004.webp",
      "avif": "assets/img/products/web/PAST-004.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/PAST-004.avif",
+     "webp": "assets/img/products/mid/PAST-004.webp"
     }
    },
    "gallery": [],
@@ -1014,6 +1153,10 @@
      "jpg": "assets/img/products/web/PAST-005.jpg",
      "webp": "assets/img/products/web/PAST-005.webp",
      "avif": "assets/img/products/web/PAST-005.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/PAST-005.avif",
+     "webp": "assets/img/products/mid/PAST-005.webp"
     }
    },
    "gallery": [],
@@ -1037,6 +1180,10 @@
      "jpg": "assets/img/products/web/PAST-006.jpg",
      "webp": "assets/img/products/web/PAST-006.webp",
      "avif": "assets/img/products/web/PAST-006.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/PAST-006.avif",
+     "webp": "assets/img/products/mid/PAST-006.webp"
     }
    },
    "gallery": [],
@@ -1060,6 +1207,10 @@
      "jpg": "assets/img/products/web/PAST-007.jpg",
      "webp": "assets/img/products/web/PAST-007.webp",
      "avif": "assets/img/products/web/PAST-007.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/PAST-007.avif",
+     "webp": "assets/img/products/mid/PAST-007.webp"
     }
    },
    "gallery": [],
@@ -1083,6 +1234,10 @@
      "jpg": "assets/img/products/web/PAST-008.jpg",
      "webp": "assets/img/products/web/PAST-008.webp",
      "avif": "assets/img/products/web/PAST-008.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/PAST-008.avif",
+     "webp": "assets/img/products/mid/PAST-008.webp"
     }
    },
    "gallery": [],
@@ -1106,6 +1261,10 @@
      "jpg": "assets/img/products/web/PAST-009.jpg",
      "webp": "assets/img/products/web/PAST-009.webp",
      "avif": "assets/img/products/web/PAST-009.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/PAST-009.avif",
+     "webp": "assets/img/products/mid/PAST-009.webp"
     }
    },
    "gallery": [],
@@ -1129,6 +1288,10 @@
      "jpg": "assets/img/products/web/ARAB-001.jpg",
      "webp": "assets/img/products/web/ARAB-001.webp",
      "avif": "assets/img/products/web/ARAB-001.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/ARAB-001.avif",
+     "webp": "assets/img/products/mid/ARAB-001.webp"
     }
    },
    "gallery": [],
@@ -1152,6 +1315,10 @@
      "jpg": "assets/img/products/web/ARAB-002.jpg",
      "webp": "assets/img/products/web/ARAB-002.webp",
      "avif": "assets/img/products/web/ARAB-002.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/ARAB-002.avif",
+     "webp": "assets/img/products/mid/ARAB-002.webp"
     }
    },
    "gallery": [],
@@ -1175,6 +1342,10 @@
      "jpg": "assets/img/products/web/ARAB-003.jpg",
      "webp": "assets/img/products/web/ARAB-003.webp",
      "avif": "assets/img/products/web/ARAB-003.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/ARAB-003.avif",
+     "webp": "assets/img/products/mid/ARAB-003.webp"
     }
    },
    "gallery": [],
@@ -1198,6 +1369,10 @@
      "jpg": "assets/img/products/web/ARAB-004.jpg",
      "webp": "assets/img/products/web/ARAB-004.webp",
      "avif": "assets/img/products/web/ARAB-004.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/ARAB-004.avif",
+     "webp": "assets/img/products/mid/ARAB-004.webp"
     }
    },
    "gallery": [],
@@ -1221,6 +1396,10 @@
      "jpg": "assets/img/products/web/ARAB-005.jpg",
      "webp": "assets/img/products/web/ARAB-005.webp",
      "avif": "assets/img/products/web/ARAB-005.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/ARAB-005.avif",
+     "webp": "assets/img/products/mid/ARAB-005.webp"
     }
    },
    "gallery": [],
@@ -1244,6 +1423,10 @@
      "jpg": "assets/img/products/web/ARAB-006.jpg",
      "webp": "assets/img/products/web/ARAB-006.webp",
      "avif": "assets/img/products/web/ARAB-006.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/ARAB-006.avif",
+     "webp": "assets/img/products/mid/ARAB-006.webp"
     }
    },
    "gallery": [],
@@ -1267,6 +1450,10 @@
      "jpg": "assets/img/products/web/ARAB-007.jpg",
      "webp": "assets/img/products/web/ARAB-007.webp",
      "avif": "assets/img/products/web/ARAB-007.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/ARAB-007.avif",
+     "webp": "assets/img/products/mid/ARAB-007.webp"
     }
    },
    "gallery": [],
@@ -1290,6 +1477,10 @@
      "jpg": "assets/img/products/web/ARAB-008.jpg",
      "webp": "assets/img/products/web/ARAB-008.webp",
      "avif": "assets/img/products/web/ARAB-008.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/ARAB-008.avif",
+     "webp": "assets/img/products/mid/ARAB-008.webp"
     }
    },
    "gallery": [],
@@ -1313,6 +1504,10 @@
      "jpg": "assets/img/products/web/ARAB-009.jpg",
      "webp": "assets/img/products/web/ARAB-009.webp",
      "avif": "assets/img/products/web/ARAB-009.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/ARAB-009.avif",
+     "webp": "assets/img/products/mid/ARAB-009.webp"
     }
    },
    "gallery": [],
@@ -1336,6 +1531,10 @@
      "jpg": "assets/img/products/web/ARAB-010.jpg",
      "webp": "assets/img/products/web/ARAB-010.webp",
      "avif": "assets/img/products/web/ARAB-010.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/ARAB-010.avif",
+     "webp": "assets/img/products/mid/ARAB-010.webp"
     }
    },
    "gallery": [],
@@ -1359,6 +1558,10 @@
      "jpg": "assets/img/products/web/ARAB-011.jpg",
      "webp": "assets/img/products/web/ARAB-011.webp",
      "avif": "assets/img/products/web/ARAB-011.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/ARAB-011.avif",
+     "webp": "assets/img/products/mid/ARAB-011.webp"
     }
    },
    "gallery": [],
@@ -1382,6 +1585,10 @@
      "jpg": "assets/img/products/web/ARAB-012.jpg",
      "webp": "assets/img/products/web/ARAB-012.webp",
      "avif": "assets/img/products/web/ARAB-012.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/ARAB-012.avif",
+     "webp": "assets/img/products/mid/ARAB-012.webp"
     }
    },
    "gallery": [],
@@ -1405,6 +1612,10 @@
      "jpg": "assets/img/products/web/ARAB-013.jpg",
      "webp": "assets/img/products/web/ARAB-013.webp",
      "avif": "assets/img/products/web/ARAB-013.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/ARAB-013.avif",
+     "webp": "assets/img/products/mid/ARAB-013.webp"
     }
    },
    "gallery": [],
@@ -1428,6 +1639,10 @@
      "jpg": "assets/img/products/web/ARAB-014.jpg",
      "webp": "assets/img/products/web/ARAB-014.webp",
      "avif": "assets/img/products/web/ARAB-014.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/ARAB-014.avif",
+     "webp": "assets/img/products/mid/ARAB-014.webp"
     }
    },
    "gallery": [],
@@ -1451,6 +1666,10 @@
      "jpg": "assets/img/products/web/ARAB-015.jpg",
      "webp": "assets/img/products/web/ARAB-015.webp",
      "avif": "assets/img/products/web/ARAB-015.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/ARAB-015.avif",
+     "webp": "assets/img/products/mid/ARAB-015.webp"
     }
    },
    "gallery": [],
@@ -1474,6 +1693,10 @@
      "jpg": "assets/img/products/web/ARAB-016.jpg",
      "webp": "assets/img/products/web/ARAB-016.webp",
      "avif": "assets/img/products/web/ARAB-016.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/ARAB-016.avif",
+     "webp": "assets/img/products/mid/ARAB-016.webp"
     }
    },
    "gallery": [],
@@ -1499,6 +1722,10 @@
      "jpg": "assets/img/products/web/ARAB-017.jpg",
      "webp": "assets/img/products/web/ARAB-017.webp",
      "avif": "assets/img/products/web/ARAB-017.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/ARAB-017.avif",
+     "webp": "assets/img/products/mid/ARAB-017.webp"
     }
    },
    "gallery": [],
@@ -1524,6 +1751,10 @@
      "jpg": "assets/img/products/web/SEC-001.jpg",
      "webp": "assets/img/products/web/SEC-001.webp",
      "avif": "assets/img/products/web/SEC-001.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/SEC-001.avif",
+     "webp": "assets/img/products/mid/SEC-001.webp"
     }
    },
    "gallery": [],
@@ -1547,6 +1778,10 @@
      "jpg": "assets/img/products/web/SEC-003.jpg",
      "webp": "assets/img/products/web/SEC-003.webp",
      "avif": "assets/img/products/web/SEC-003.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/SEC-003.avif",
+     "webp": "assets/img/products/mid/SEC-003.webp"
     }
    },
    "gallery": [],
@@ -1570,6 +1805,10 @@
      "jpg": "assets/img/products/web/SEC-004.jpg",
      "webp": "assets/img/products/web/SEC-004.webp",
      "avif": "assets/img/products/web/SEC-004.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/SEC-004.avif",
+     "webp": "assets/img/products/mid/SEC-004.webp"
     }
    },
    "gallery": [],
@@ -1593,6 +1832,10 @@
      "jpg": "assets/img/products/web/SEC-005.jpg",
      "webp": "assets/img/products/web/SEC-005.webp",
      "avif": "assets/img/products/web/SEC-005.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/SEC-005.avif",
+     "webp": "assets/img/products/mid/SEC-005.webp"
     }
    },
    "gallery": [],
@@ -1616,6 +1859,10 @@
      "jpg": "assets/img/products/web/SEC-006.jpg",
      "webp": "assets/img/products/web/SEC-006.webp",
      "avif": "assets/img/products/web/SEC-006.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/SEC-006.avif",
+     "webp": "assets/img/products/mid/SEC-006.webp"
     }
    },
    "gallery": [],
@@ -1639,6 +1886,10 @@
      "jpg": "assets/img/products/web/SEC-007.jpg",
      "webp": "assets/img/products/web/SEC-007.webp",
      "avif": "assets/img/products/web/SEC-007.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/SEC-007.avif",
+     "webp": "assets/img/products/mid/SEC-007.webp"
     }
    },
    "gallery": [],
@@ -1662,6 +1913,10 @@
      "jpg": "assets/img/products/web/SEC-008.jpg",
      "webp": "assets/img/products/web/SEC-008.webp",
      "avif": "assets/img/products/web/SEC-008.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/SEC-008.avif",
+     "webp": "assets/img/products/mid/SEC-008.webp"
     }
    },
    "gallery": [],
@@ -1685,6 +1940,10 @@
      "jpg": "assets/img/products/web/SEC-009.jpg",
      "webp": "assets/img/products/web/SEC-009.webp",
      "avif": "assets/img/products/web/SEC-009.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/SEC-009.avif",
+     "webp": "assets/img/products/mid/SEC-009.webp"
     }
    },
    "gallery": [],
@@ -1708,6 +1967,10 @@
      "jpg": "assets/img/products/web/SEC-010.jpg",
      "webp": "assets/img/products/web/SEC-010.webp",
      "avif": "assets/img/products/web/SEC-010.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/SEC-010.avif",
+     "webp": "assets/img/products/mid/SEC-010.webp"
     }
    },
    "gallery": [],
@@ -1731,6 +1994,10 @@
      "jpg": "assets/img/products/web/SEC-011.jpg",
      "webp": "assets/img/products/web/SEC-011.webp",
      "avif": "assets/img/products/web/SEC-011.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/SEC-011.avif",
+     "webp": "assets/img/products/mid/SEC-011.webp"
     }
    },
    "gallery": [],
@@ -1754,6 +2021,10 @@
      "jpg": "assets/img/products/web/SEC-012.jpg",
      "webp": "assets/img/products/web/SEC-012.webp",
      "avif": "assets/img/products/web/SEC-012.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/SEC-012.avif",
+     "webp": "assets/img/products/mid/SEC-012.webp"
     }
    },
    "gallery": [],
@@ -1777,6 +2048,10 @@
      "jpg": "assets/img/products/web/SEC-013.jpg",
      "webp": "assets/img/products/web/SEC-013.webp",
      "avif": "assets/img/products/web/SEC-013.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/SEC-013.avif",
+     "webp": "assets/img/products/mid/SEC-013.webp"
     }
    },
    "gallery": [],
@@ -1800,6 +2075,10 @@
      "jpg": "assets/img/products/web/SEC-014.jpg",
      "webp": "assets/img/products/web/SEC-014.webp",
      "avif": "assets/img/products/web/SEC-014.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/SEC-014.avif",
+     "webp": "assets/img/products/mid/SEC-014.webp"
     }
    },
    "gallery": [],
@@ -1823,6 +2102,10 @@
      "jpg": "assets/img/products/web/SEC-015.jpg",
      "webp": "assets/img/products/web/SEC-015.webp",
      "avif": "assets/img/products/web/SEC-015.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/SEC-015.avif",
+     "webp": "assets/img/products/mid/SEC-015.webp"
     }
    },
    "gallery": [],
@@ -1846,6 +2129,10 @@
      "jpg": "assets/img/products/web/SEC-016.jpg",
      "webp": "assets/img/products/web/SEC-016.webp",
      "avif": "assets/img/products/web/SEC-016.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/SEC-016.avif",
+     "webp": "assets/img/products/mid/SEC-016.webp"
     }
    },
    "gallery": [],
@@ -1869,6 +2156,10 @@
      "jpg": "assets/img/products/web/SEC-017.jpg",
      "webp": "assets/img/products/web/SEC-017.webp",
      "avif": "assets/img/products/web/SEC-017.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/SEC-017.avif",
+     "webp": "assets/img/products/mid/SEC-017.webp"
     }
    },
    "gallery": [],
@@ -1892,6 +2183,10 @@
      "jpg": "assets/img/products/web/SEC-018.jpg",
      "webp": "assets/img/products/web/SEC-018.webp",
      "avif": "assets/img/products/web/SEC-018.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/SEC-018.avif",
+     "webp": "assets/img/products/mid/SEC-018.webp"
     }
    },
    "gallery": [],
@@ -1915,6 +2210,10 @@
      "jpg": "assets/img/products/web/SEC-019.jpg",
      "webp": "assets/img/products/web/SEC-019.webp",
      "avif": "assets/img/products/web/SEC-019.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/SEC-019.avif",
+     "webp": "assets/img/products/mid/SEC-019.webp"
     }
    },
    "gallery": [],
