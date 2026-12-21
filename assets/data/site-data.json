@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30 15:38",
+ "generated": "2026-12-21 16:19",
  "brand": {
   "name": "Honey",
   "name_caps": "HONEY",
@@ -95,7 +95,7 @@
    "name_en": "Chocolate",
    "sort": 1,
    "description": "ألواح وقطع شوكولا مرّة وحلوة، سادة ومحشوّة.",
-   "count": 31,
+   "count": 30,
    "cover": "CHOC-029",
    "catalog": "honey-chocolate"
   },
@@ -791,39 +791,6 @@
     "mid": {
      "avif": "assets/img/products/mid/CHOC-028.avif",
      "webp": "assets/img/products/mid/CHOC-028.webp"
-    }
-   },
-   "gallery": [],
-   "fields": {},
-   "extra": [
-    {
-     "label": "نوع الشوكولا",
-     "value": "(زبدة كاكاو)",
-     "visible": true
-    }
-   ]
-  },
-  {
-   "id": "CHOC-024",
-   "name": "شوكولا ملوكية بندق (زبدة كاكاو)",
-   "name_en": null,
-   "category": "chocolate",
-   "order": 25,
-   "featured": false,
-   "img": {
-    "thumb": {
-     "jpg": "assets/img/products/thumb/CHOC-024.jpg",
-     "webp": "assets/img/products/thumb/CHOC-024.webp",
-     "avif": "assets/img/products/thumb/CHOC-024.avif"
-    },
-    "web": {
-     "jpg": "assets/img/products/web/CHOC-024.jpg",
-     "webp": "assets/img/products/web/CHOC-024.webp",
-     "avif": "assets/img/products/web/CHOC-024.avif"
-    },
-    "mid": {
-     "avif": "assets/img/products/mid/CHOC-024.avif",
-     "webp": "assets/img/products/mid/CHOC-024.webp"
     }
    },
    "gallery": [],
