@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 16:19",
+ "generated": "2026-12-23 16:16",
  "brand": {
   "name": "Honey",
   "name_caps": "HONEY",
@@ -95,7 +95,7 @@
    "name_en": "Chocolate",
    "sort": 1,
    "description": "ألواح وقطع شوكولا مرّة وحلوة، سادة ومحشوّة.",
-   "count": 30,
+   "count": 29,
    "cover": "CHOC-029",
    "catalog": "honey-chocolate"
   },
@@ -131,33 +131,6 @@
   }
  ],
  "products": [
-  {
-   "id": "CHOC-001",
-   "name": "بلاطة لوز مرة",
-   "name_en": null,
-   "category": "chocolate",
-   "order": 1,
-   "featured": false,
-   "img": {
-    "thumb": {
-     "jpg": "assets/img/products/thumb/CHOC-001.jpg",
-     "webp": "assets/img/products/thumb/CHOC-001.webp",
-     "avif": "assets/img/products/thumb/CHOC-001.avif"
-    },
-    "web": {
-     "jpg": "assets/img/products/web/CHOC-001.jpg",
-     "webp": "assets/img/products/web/CHOC-001.webp",
-     "avif": "assets/img/products/web/CHOC-001.avif"
-    },
-    "mid": {
-     "avif": "assets/img/products/mid/CHOC-001.avif",
-     "webp": "assets/img/products/mid/CHOC-001.webp"
-    }
-   },
-   "gallery": [],
-   "fields": {},
-   "extra": []
-  },
   {
    "id": "CHOC-002",
    "name": "بلاطة لوز حلوة",
