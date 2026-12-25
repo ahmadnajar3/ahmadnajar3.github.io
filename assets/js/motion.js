@@ -9,6 +9,7 @@
    - custom cursor and magnetic buttons (mouse only), 3D tilt + light on product cards
    - glass pill that follows the pointer in the desktop menu
    - soft light that follows the pointer on cards and glass ([data-glow]); hero photos tilt toward the pointer
+   - touch: a tap on a card or section sends one quiet glint across its photo and presses it 2px down
    - catalog covers tilt like a booklet
    - numbers count up once when they come into view
    - sliding indicator for the section chips on the products page
@@ -131,12 +132,12 @@
     document.documentElement.addEventListener("pointerleave", () => cur.classList.remove("on"));
   }
 
-  /* ---------- magnetic controls (mouse only): primary buttons lean a few pixels toward the pointer ---------- */
+  /* ---------- magnetic controls (mouse only): buttons lean up to 2px toward the pointer ---------- */
   if (fine() && !reduced()) {
     const pull = rafThrottle((el, e) => {
       const r = el.getBoundingClientRect();
-      el.style.setProperty("--mx", (((e.clientX - r.left) / r.width - .5) * 8).toFixed(1) + "px");
-      el.style.setProperty("--my", (((e.clientY - r.top) / r.height - .5) * 6).toFixed(1) + "px");
+      el.style.setProperty("--mx", (((e.clientX - r.left) / r.width - .5) * 4).toFixed(1) + "px");
+      el.style.setProperty("--my", (((e.clientY - r.top) / r.height - .5) * 2).toFixed(1) + "px");
     });
     document.addEventListener("pointermove", (e) => {
       if (e.pointerType !== "mouse") return;
@@ -148,6 +149,26 @@
       if (el && !el.contains(e.relatedTarget)) { el.style.setProperty("--mx", "0px"); el.style.setProperty("--my", "0px"); }
     });
   }
+
+  /* ---------- touch ----------
+     A finger resting on a button or card presses it 2px down (.press). It waits 70ms and is dropped as soon as the
+     page starts to scroll, so swiping over the cards never makes them jump. The glint waits for a real tap («click»). */
+  let pressT = null, pressed = null;
+  const release = (wait) => { clearTimeout(pressT); const el = pressed; pressed = null; if (el) setTimeout(() => el.classList.remove("press"), wait); };
+  document.addEventListener("pointerdown", (e) => {
+    if (e.pointerType === "mouse" || reduced()) return;
+    const el = e.target.closest && e.target.closest(".btn, .icon-btn, .card, .cat");
+    release(0); if (!el) return;
+    pressT = setTimeout(() => { pressed = el; el.classList.add("press"); }, 70);
+  }, { passive: true });
+  document.addEventListener("pointerup", () => release(160), { passive: true });
+  document.addEventListener("pointercancel", () => release(0), { passive: true });
+  document.addEventListener("click", (e) => {
+    if (fine() || reduced()) return;
+    const el = e.target.closest && e.target.closest(".card, .cat, .cat-item");
+    if (!el || el.classList.contains("tap")) return;
+    el.classList.add("tap"); setTimeout(() => el.classList.remove("tap"), 950);
+  });
 
   /* ---------- marquee without scroll-driven animations: a light JS version of the same scroll link ---------- */
   const mqTrack = $(".marquee .track");

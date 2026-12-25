@@ -150,7 +150,7 @@
   const pageOf = (id) => "product-" + encodeURIComponent(id) + ".html";
   const WIDE_SIZES = "(max-width: 699px) 100vw, (max-width: 1099px) 33vw, 640px";
   const card = (p, wide = false) => `<a class="card${wide ? " wide" : ""}" href="${esc(pageOf(p.id))}" data-id="${esc(p.id)}">
-      <div class="ph">${picture(p, wide ? WIDE_SIZES : GRID_SIZES, false, wide)}</div>
+      <div class="ph">${picture(p, wide ? WIDE_SIZES : GRID_SIZES, false, wide)}<i class="glint" aria-hidden="true"></i></div>
       <div class="body"><h3>${esc(p.name)}</h3><div class="meta">${esc(catName(p.category))}</div>
       <span class="ref" aria-label="الرقم المرجعي">${esc(p.id)}</span></div></a>`;
   // editorial rhythm: a large card opens each run of 13 (fills exactly 4 rows of a 4-column grid)
