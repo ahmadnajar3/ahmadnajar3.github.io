@@ -1,6 +1,6 @@
 """Shared paths and helpers for the HONEY system. All paths are relative to the project root,
 so the whole folder can be moved anywhere (Desktop, USB drive, server)."""
-import json, os, hashlib, shutil, datetime, pathlib
+import json, os, hashlib, shutil, datetime, pathlib, time
 
 # HONEY_ROOT lets the tests (and a server install) point the tools at another copy of the project
 ROOT = os.environ.get("HONEY_ROOT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -55,7 +55,13 @@ def save_json(path, data, backup=True):
     tmp = path + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
-    os.replace(tmp, path)
+    for left in range(9, -1, -1):
+        try:
+            os.replace(tmp, path); return
+        except PermissionError:       # Windows: another program (antivirus, backup) has the file open for a moment
+            if not left:
+                raise
+            time.sleep(.1)
 
 
 def sha1(path):
