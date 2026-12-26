@@ -117,14 +117,26 @@ ul, ol { margin: 0; padding: 0; }
 .icon-btn:hover { background: color-mix(in srgb, currentColor 9%, transparent); }
 .icon-btn:active, .icon-btn.press { --ly: 0px; transform: scale(.95); }
 
-/* ---------- brand curtain (first page of a visit; pure CSS so it never blocks the page) ---------- */
-html.curtain { --intro: 1050ms; }
-html.curtain::before, html.curtain::after { content: ""; position: fixed; pointer-events: none; z-index: 1000; }
-html.curtain::before { inset: 0; background: var(--night); animation: curtain-lift 900ms var(--ease-glide) 850ms forwards; }
-html.curtain::after { inset: 50% auto auto 50%; width: 168px; height: 96px; margin: -48px 0 0 -84px; background: url("../img/brand/honey-logo-reversed.svg") center / contain no-repeat;
-                      animation: curtain-logo 1150ms var(--ease-honey) both, m-fade-out 380ms var(--ease-exit) 820ms forwards; }
-@keyframes curtain-lift { to { clip-path: inset(0 0 100% 0); } }
-@keyframes curtain-logo { from { opacity: 0; transform: translateY(14px) scale(.94); filter: blur(6px); } 55% { opacity: 1; transform: none; filter: none; } }
+/* ---------- intro (first page of a visit): threads write the logo; drawn by assets/js/intro.js ---------- */
+html.intro:not(.intro-out)::before { content: ""; position: fixed; inset: 0; z-index: 999; background: var(--night); }   /* until intro.js takes over */
+.honey-intro { position: fixed; inset: 0; z-index: 1000; overflow: hidden; direction: ltr;
+  background: radial-gradient(ellipse 62% 58% at 50% 46%, #6a4227 0%, #432819 40%, var(--night) 78%); }
+.honey-intro canvas { position: absolute; inset: 0; width: 100%; height: 100%; transition: opacity 260ms linear; }
+.honey-intro .hi-logo { max-width: none; position: absolute; left: 50%; top: 50%; opacity: 0; transition: opacity 220ms linear; }
+.honey-intro.named .hi-logo { opacity: 1; }
+.honey-intro.named canvas { opacity: 0; transition-delay: 160ms; }
+.honey-intro.plain .hi-logo { opacity: 1; transition: opacity 700ms var(--ease-honey); }
+.honey-intro.leave { pointer-events: none; clip-path: inset(0 0 100% 0); transition: clip-path 860ms cubic-bezier(.6, .02, .2, 1); }
+.honey-intro.leave .hi-logo { translate: 0 -34px; opacity: 0; transition: translate 860ms cubic-bezier(.6, .02, .2, 1), opacity 460ms ease-in 120ms; }
+.honey-intro.fast.leave, .honey-intro.fast.leave .hi-logo { transition-duration: 260ms; transition-delay: 0ms; }
+.hi-skip { position: absolute; bottom: max(22px, env(safe-area-inset-bottom)); left: max(22px, env(safe-area-inset-left)); min-width: 88px; min-height: 44px; padding: 0 22px;
+  font: 500 15px/1 Plex, sans-serif; direction: rtl; color: var(--pearl); background: rgba(30, 16, 10, .78); border: 1px solid rgba(250, 246, 239, .34); border-radius: 999px; cursor: pointer; }
+.hi-skip:hover { background: rgba(30, 16, 10, .95); border-color: rgba(250, 246, 239, .6); }
+.hi-skip:focus-visible { outline: 2px solid var(--champagne-light); outline-offset: 3px; }
+.leave .hi-skip { opacity: 0; }
+/* the page underneath waits, and starts its own arrival when the curtain lifts */
+html.intro:not(.intro-out) body > :not(.honey-intro), html.intro:not(.intro-out) body > :not(.honey-intro) *,
+html.intro:not(.intro-out) body > :not(.honey-intro) *::before, html.intro:not(.intro-out) body > :not(.honey-intro) *::after { animation-play-state: paused !important; }
 
 /* ---------- header ---------- */
 .site-header { position: absolute; inset-inline: 0; top: 0; z-index: 70; color: var(--pearl); isolation: isolate; }

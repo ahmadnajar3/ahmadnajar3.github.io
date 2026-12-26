@@ -217,18 +217,22 @@ def seo_head(D, path, image=None, robots=None, extra=""):
     return "\n".join(out)
 
 
-# First page of a visit: a short brand curtain (pure CSS, never blocks clicks, skipped with reduced motion).
-HEAD_SCRIPT = ('<script>(function(d){d.classList.add("js");try{if(!sessionStorage.getItem("honey:intro")&&'
-               '!matchMedia("(prefers-reduced-motion: reduce)").matches){d.classList.add("curtain");'
-               'sessionStorage.setItem("honey:intro","1")}}catch(e){}})(document.documentElement)</script>')
+# First page of a visit: the intro (assets/js/intro.js) is loaded and played; every other page does not even download it.
+# Skipped with reduced motion; if the file has not arrived after 3.5 s the page is shown without it.
+def head_script():
+    return ('<script>(function(d){d.classList.add("js");try{if(!sessionStorage.getItem("honey:intro")&&'
+            '!matchMedia("(prefers-reduced-motion: reduce)").matches){d.classList.add("intro");'
+            'sessionStorage.setItem("honey:intro","1");var s=document.createElement("script");'
+            f's.src="assets/js/intro.js?v={av("assets/js/intro.js")}";document.head.appendChild(s);'
+            'setTimeout(function(){if(!window.HoneyIntro)d.classList.remove("intro")},3500)}}catch(e){}})(document.documentElement)</script>')
 
 
 # Content-Security-Policy as a <meta> tag (GitHub Pages cannot send HTTP security headers). Everything the site
-# uses comes from its own address; the only inline script is HEAD_SCRIPT, allowed by its hash. Inline style=""
+# uses comes from its own address; the only inline script is head_script(), allowed by its hash. Inline style=""
 # attributes are used by the layout, so styles keep 'unsafe-inline' (styles cannot run code).
 # file: lets the pages still work when 05_Website/index.html is opened directly from the folder.
 def csp():
-    h = base64.b64encode(hashlib.sha256(re.sub(r"^<script>|</script>$", "", HEAD_SCRIPT).encode()).digest()).decode()
+    h = base64.b64encode(hashlib.sha256(re.sub(r"^<script>|</script>$", "", head_script()).encode()).digest()).decode()
     return ("default-src 'self' file:; script-src 'self' file: 'sha256-" + h + "'; style-src 'self' file: 'unsafe-inline'; "
             "img-src 'self' file: data: blob:; font-src 'self' file:; connect-src 'self'; media-src 'self'; "
             "object-src 'none'; frame-src 'none'; worker-src 'none'; base-uri 'self'; form-action 'self'")
@@ -275,7 +279,7 @@ def layout(D, page, title, desc, body, current=None, js_rendered=False, seo="", 
 <link rel="stylesheet" href="assets/css/tokens.css?v={av("assets/css/tokens.css")}">
 <link rel="stylesheet" href="assets/css/motion.css?v={av("assets/css/motion.css")}">
 <link rel="stylesheet" href="assets/css/site.css?v={av("assets/css/site.css")}">{expect}
-{HEAD_SCRIPT}
+{head_script()}
 </head>
 <body data-page="{page}"{body_attrs}>
 <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
