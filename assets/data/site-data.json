@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27 14:22",
+ "generated": "2026-12-27 15:39",
  "brand": {
   "name": "Honey",
   "name_caps": "HONEY",
@@ -95,7 +95,7 @@
    "name_en": "Chocolate",
    "sort": 1,
    "description": "ألواح وقطع شوكولا مرّة وحلوة، سادة ومحشوّة.",
-   "count": 42,
+   "count": 43,
    "cover": "CHOC-029",
    "catalog": "honey-chocolate"
   },
@@ -682,53 +682,26 @@
    "extra": []
   },
   {
-   "id": "CHOC-020",
-   "name": "شوكولا ملوكية لوز مرة",
+   "id": "CHOC-045",
+   "name": "ملوكية بندق مرة",
    "name_en": null,
    "category": "chocolate",
    "order": 20,
    "featured": false,
    "img": {
     "thumb": {
-     "jpg": "assets/img/products/thumb/CHOC-020.jpg",
-     "webp": "assets/img/products/thumb/CHOC-020.webp",
-     "avif": "assets/img/products/thumb/CHOC-020.avif"
+     "jpg": "assets/img/products/thumb/CHOC-045.jpg",
+     "webp": "assets/img/products/thumb/CHOC-045.webp",
+     "avif": "assets/img/products/thumb/CHOC-045.avif"
     },
     "web": {
-     "jpg": "assets/img/products/web/CHOC-020.jpg",
-     "webp": "assets/img/products/web/CHOC-020.webp",
-     "avif": "assets/img/products/web/CHOC-020.avif"
+     "jpg": "assets/img/products/web/CHOC-045.jpg",
+     "webp": "assets/img/products/web/CHOC-045.webp",
+     "avif": "assets/img/products/web/CHOC-045.avif"
     },
     "mid": {
-     "avif": "assets/img/products/mid/CHOC-020.avif",
-     "webp": "assets/img/products/mid/CHOC-020.webp"
-    }
-   },
-   "gallery": [],
-   "fields": {},
-   "extra": []
-  },
-  {
-   "id": "CHOC-021",
-   "name": "شوكولا ملوكية لوز حلوة",
-   "name_en": null,
-   "category": "chocolate",
-   "order": 21,
-   "featured": false,
-   "img": {
-    "thumb": {
-     "jpg": "assets/img/products/thumb/CHOC-021.jpg",
-     "webp": "assets/img/products/thumb/CHOC-021.webp",
-     "avif": "assets/img/products/thumb/CHOC-021.avif"
-    },
-    "web": {
-     "jpg": "assets/img/products/web/CHOC-021.jpg",
-     "webp": "assets/img/products/web/CHOC-021.webp",
-     "avif": "assets/img/products/web/CHOC-021.avif"
-    },
-    "mid": {
-     "avif": "assets/img/products/mid/CHOC-021.avif",
-     "webp": "assets/img/products/mid/CHOC-021.webp"
+     "avif": "assets/img/products/mid/CHOC-045.avif",
+     "webp": "assets/img/products/mid/CHOC-045.webp"
     }
    },
    "gallery": [],
@@ -740,7 +713,7 @@
    "name": "روشيه بندق مرة",
    "name_en": null,
    "category": "chocolate",
-   "order": 22,
+   "order": 21,
    "featured": false,
    "img": {
     "thumb": {
@@ -767,7 +740,7 @@
    "name": "روشيه بندق حلوو",
    "name_en": null,
    "category": "chocolate",
-   "order": 23,
+   "order": 22,
    "featured": false,
    "img": {
     "thumb": {
@@ -790,38 +763,11 @@
    "extra": []
   },
   {
-   "id": "CHOC-041",
-   "name": "روشيه لوز حلوة",
-   "name_en": null,
-   "category": "chocolate",
-   "order": 24,
-   "featured": false,
-   "img": {
-    "thumb": {
-     "jpg": "assets/img/products/thumb/CHOC-041.jpg",
-     "webp": "assets/img/products/thumb/CHOC-041.webp",
-     "avif": "assets/img/products/thumb/CHOC-041.avif"
-    },
-    "web": {
-     "jpg": "assets/img/products/web/CHOC-041.jpg",
-     "webp": "assets/img/products/web/CHOC-041.webp",
-     "avif": "assets/img/products/web/CHOC-041.avif"
-    },
-    "mid": {
-     "avif": "assets/img/products/mid/CHOC-041.avif",
-     "webp": "assets/img/products/mid/CHOC-041.webp"
-    }
-   },
-   "gallery": [],
-   "fields": {},
-   "extra": []
-  },
-  {
    "id": "CHOC-042",
    "name": "بلاطة بندق مرة",
    "name_en": null,
    "category": "chocolate",
-   "order": 25,
+   "order": 23,
    "featured": false,
    "img": {
     "thumb": {
@@ -848,7 +794,7 @@
    "name": "بلاطة بندق حلوة",
    "name_en": null,
    "category": "chocolate",
-   "order": 26,
+   "order": 24,
    "featured": false,
    "img": {
     "thumb": {
@@ -871,11 +817,173 @@
    "extra": []
   },
   {
+   "id": "CHOC-007",
+   "name": "شوكولا كريمة بندق",
+   "name_en": null,
+   "category": "chocolate",
+   "order": 25,
+   "featured": false,
+   "img": {
+    "thumb": {
+     "jpg": "assets/img/products/thumb/CHOC-007.jpg",
+     "webp": "assets/img/products/thumb/CHOC-007.webp",
+     "avif": "assets/img/products/thumb/CHOC-007.avif"
+    },
+    "web": {
+     "jpg": "assets/img/products/web/CHOC-007.jpg",
+     "webp": "assets/img/products/web/CHOC-007.webp",
+     "avif": "assets/img/products/web/CHOC-007.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-007.avif",
+     "webp": "assets/img/products/mid/CHOC-007.webp"
+    }
+   },
+   "gallery": [],
+   "fields": {},
+   "extra": []
+  },
+  {
+   "id": "CHOC-011",
+   "name": "فريرو",
+   "name_en": null,
+   "category": "chocolate",
+   "order": 26,
+   "featured": false,
+   "img": {
+    "thumb": {
+     "jpg": "assets/img/products/thumb/CHOC-011.jpg",
+     "webp": "assets/img/products/thumb/CHOC-011.webp",
+     "avif": "assets/img/products/thumb/CHOC-011.avif"
+    },
+    "web": {
+     "jpg": "assets/img/products/web/CHOC-011.jpg",
+     "webp": "assets/img/products/web/CHOC-011.webp",
+     "avif": "assets/img/products/web/CHOC-011.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-011.avif",
+     "webp": "assets/img/products/mid/CHOC-011.webp"
+    }
+   },
+   "gallery": [],
+   "fields": {},
+   "extra": []
+  },
+  {
+   "id": "CHOC-017",
+   "name": "شوكولا كريمة بندق",
+   "name_en": null,
+   "category": "chocolate",
+   "order": 27,
+   "featured": false,
+   "img": {
+    "thumb": {
+     "jpg": "assets/img/products/thumb/CHOC-017.jpg",
+     "webp": "assets/img/products/thumb/CHOC-017.webp",
+     "avif": "assets/img/products/thumb/CHOC-017.avif"
+    },
+    "web": {
+     "jpg": "assets/img/products/web/CHOC-017.jpg",
+     "webp": "assets/img/products/web/CHOC-017.webp",
+     "avif": "assets/img/products/web/CHOC-017.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-017.avif",
+     "webp": "assets/img/products/mid/CHOC-017.webp"
+    }
+   },
+   "gallery": [],
+   "fields": {},
+   "extra": []
+  },
+  {
+   "id": "CHOC-020",
+   "name": "شوكولا ملوكية لوز مرة",
+   "name_en": null,
+   "category": "chocolate",
+   "order": 28,
+   "featured": false,
+   "img": {
+    "thumb": {
+     "jpg": "assets/img/products/thumb/CHOC-020.jpg",
+     "webp": "assets/img/products/thumb/CHOC-020.webp",
+     "avif": "assets/img/products/thumb/CHOC-020.avif"
+    },
+    "web": {
+     "jpg": "assets/img/products/web/CHOC-020.jpg",
+     "webp": "assets/img/products/web/CHOC-020.webp",
+     "avif": "assets/img/products/web/CHOC-020.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-020.avif",
+     "webp": "assets/img/products/mid/CHOC-020.webp"
+    }
+   },
+   "gallery": [],
+   "fields": {},
+   "extra": []
+  },
+  {
+   "id": "CHOC-021",
+   "name": "شوكولا ملوكية لوز حلوة",
+   "name_en": null,
+   "category": "chocolate",
+   "order": 29,
+   "featured": false,
+   "img": {
+    "thumb": {
+     "jpg": "assets/img/products/thumb/CHOC-021.jpg",
+     "webp": "assets/img/products/thumb/CHOC-021.webp",
+     "avif": "assets/img/products/thumb/CHOC-021.avif"
+    },
+    "web": {
+     "jpg": "assets/img/products/web/CHOC-021.jpg",
+     "webp": "assets/img/products/web/CHOC-021.webp",
+     "avif": "assets/img/products/web/CHOC-021.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-021.avif",
+     "webp": "assets/img/products/mid/CHOC-021.webp"
+    }
+   },
+   "gallery": [],
+   "fields": {},
+   "extra": []
+  },
+  {
+   "id": "CHOC-041",
+   "name": "روشيه لوز حلوة",
+   "name_en": null,
+   "category": "chocolate",
+   "order": 30,
+   "featured": false,
+   "img": {
+    "thumb": {
+     "jpg": "assets/img/products/thumb/CHOC-041.jpg",
+     "webp": "assets/img/products/thumb/CHOC-041.webp",
+     "avif": "assets/img/products/thumb/CHOC-041.avif"
+    },
+    "web": {
+     "jpg": "assets/img/products/web/CHOC-041.jpg",
+     "webp": "assets/img/products/web/CHOC-041.webp",
+     "avif": "assets/img/products/web/CHOC-041.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-041.avif",
+     "webp": "assets/img/products/mid/CHOC-041.webp"
+    }
+   },
+   "gallery": [],
+   "fields": {},
+   "extra": []
+  },
+  {
    "id": "CHOC-002",
    "name": "بلاطة لوز حلوة",
    "name_en": null,
    "category": "chocolate",
-   "order": 27,
+   "order": 31,
    "featured": false,
    "img": {
     "thumb": {
@@ -902,7 +1010,7 @@
    "name": "بلاطة لوز مرة",
    "name_en": null,
    "category": "chocolate",
-   "order": 28,
+   "order": 32,
    "featured": false,
    "img": {
     "thumb": {
@@ -918,114 +1026,6 @@
     "mid": {
      "avif": "assets/img/products/mid/CHOC-001.avif",
      "webp": "assets/img/products/mid/CHOC-001.webp"
-    }
-   },
-   "gallery": [],
-   "fields": {},
-   "extra": []
-  },
-  {
-   "id": "CHOC-003",
-   "name": "شوكولا لوتس",
-   "name_en": null,
-   "category": "chocolate",
-   "order": 29,
-   "featured": false,
-   "img": {
-    "thumb": {
-     "jpg": "assets/img/products/thumb/CHOC-003.jpg",
-     "webp": "assets/img/products/thumb/CHOC-003.webp",
-     "avif": "assets/img/products/thumb/CHOC-003.avif"
-    },
-    "web": {
-     "jpg": "assets/img/products/web/CHOC-003.jpg",
-     "webp": "assets/img/products/web/CHOC-003.webp",
-     "avif": "assets/img/products/web/CHOC-003.avif"
-    },
-    "mid": {
-     "avif": "assets/img/products/mid/CHOC-003.avif",
-     "webp": "assets/img/products/mid/CHOC-003.webp"
-    }
-   },
-   "gallery": [],
-   "fields": {},
-   "extra": []
-  },
-  {
-   "id": "CHOC-004",
-   "name": "شوكولا سادة حلوة",
-   "name_en": null,
-   "category": "chocolate",
-   "order": 30,
-   "featured": false,
-   "img": {
-    "thumb": {
-     "jpg": "assets/img/products/thumb/CHOC-004.jpg",
-     "webp": "assets/img/products/thumb/CHOC-004.webp",
-     "avif": "assets/img/products/thumb/CHOC-004.avif"
-    },
-    "web": {
-     "jpg": "assets/img/products/web/CHOC-004.jpg",
-     "webp": "assets/img/products/web/CHOC-004.webp",
-     "avif": "assets/img/products/web/CHOC-004.avif"
-    },
-    "mid": {
-     "avif": "assets/img/products/mid/CHOC-004.avif",
-     "webp": "assets/img/products/mid/CHOC-004.webp"
-    }
-   },
-   "gallery": [],
-   "fields": {},
-   "extra": []
-  },
-  {
-   "id": "CHOC-005",
-   "name": "شوكولا سادة مرة",
-   "name_en": null,
-   "category": "chocolate",
-   "order": 31,
-   "featured": false,
-   "img": {
-    "thumb": {
-     "jpg": "assets/img/products/thumb/CHOC-005.jpg",
-     "webp": "assets/img/products/thumb/CHOC-005.webp",
-     "avif": "assets/img/products/thumb/CHOC-005.avif"
-    },
-    "web": {
-     "jpg": "assets/img/products/web/CHOC-005.jpg",
-     "webp": "assets/img/products/web/CHOC-005.webp",
-     "avif": "assets/img/products/web/CHOC-005.avif"
-    },
-    "mid": {
-     "avif": "assets/img/products/mid/CHOC-005.avif",
-     "webp": "assets/img/products/mid/CHOC-005.webp"
-    }
-   },
-   "gallery": [],
-   "fields": {},
-   "extra": []
-  },
-  {
-   "id": "CHOC-007",
-   "name": "شوكولا كريمة بندق",
-   "name_en": null,
-   "category": "chocolate",
-   "order": 32,
-   "featured": false,
-   "img": {
-    "thumb": {
-     "jpg": "assets/img/products/thumb/CHOC-007.jpg",
-     "webp": "assets/img/products/thumb/CHOC-007.webp",
-     "avif": "assets/img/products/thumb/CHOC-007.avif"
-    },
-    "web": {
-     "jpg": "assets/img/products/web/CHOC-007.jpg",
-     "webp": "assets/img/products/web/CHOC-007.webp",
-     "avif": "assets/img/products/web/CHOC-007.avif"
-    },
-    "mid": {
-     "avif": "assets/img/products/mid/CHOC-007.avif",
-     "webp": "assets/img/products/mid/CHOC-007.webp"
     }
    },
    "gallery": [],
@@ -1060,11 +1060,92 @@
    "extra": []
   },
   {
+   "id": "CHOC-003",
+   "name": "شوكولا لوتس",
+   "name_en": null,
+   "category": "chocolate",
+   "order": 34,
+   "featured": false,
+   "img": {
+    "thumb": {
+     "jpg": "assets/img/products/thumb/CHOC-003.jpg",
+     "webp": "assets/img/products/thumb/CHOC-003.webp",
+     "avif": "assets/img/products/thumb/CHOC-003.avif"
+    },
+    "web": {
+     "jpg": "assets/img/products/web/CHOC-003.jpg",
+     "webp": "assets/img/products/web/CHOC-003.webp",
+     "avif": "assets/img/products/web/CHOC-003.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-003.avif",
+     "webp": "assets/img/products/mid/CHOC-003.webp"
+    }
+   },
+   "gallery": [],
+   "fields": {},
+   "extra": []
+  },
+  {
+   "id": "CHOC-004",
+   "name": "شوكولا سادة حلوة",
+   "name_en": null,
+   "category": "chocolate",
+   "order": 35,
+   "featured": false,
+   "img": {
+    "thumb": {
+     "jpg": "assets/img/products/thumb/CHOC-004.jpg",
+     "webp": "assets/img/products/thumb/CHOC-004.webp",
+     "avif": "assets/img/products/thumb/CHOC-004.avif"
+    },
+    "web": {
+     "jpg": "assets/img/products/web/CHOC-004.jpg",
+     "webp": "assets/img/products/web/CHOC-004.webp",
+     "avif": "assets/img/products/web/CHOC-004.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-004.avif",
+     "webp": "assets/img/products/mid/CHOC-004.webp"
+    }
+   },
+   "gallery": [],
+   "fields": {},
+   "extra": []
+  },
+  {
+   "id": "CHOC-005",
+   "name": "شوكولا سادة مرة",
+   "name_en": null,
+   "category": "chocolate",
+   "order": 36,
+   "featured": false,
+   "img": {
+    "thumb": {
+     "jpg": "assets/img/products/thumb/CHOC-005.jpg",
+     "webp": "assets/img/products/thumb/CHOC-005.webp",
+     "avif": "assets/img/products/thumb/CHOC-005.avif"
+    },
+    "web": {
+     "jpg": "assets/img/products/web/CHOC-005.jpg",
+     "webp": "assets/img/products/web/CHOC-005.webp",
+     "avif": "assets/img/products/web/CHOC-005.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/CHOC-005.avif",
+     "webp": "assets/img/products/mid/CHOC-005.webp"
+    }
+   },
+   "gallery": [],
+   "fields": {},
+   "extra": []
+  },
+  {
    "id": "CHOC-009",
    "name": "شوكولا نسكافيه حلوة",
    "name_en": null,
    "category": "chocolate",
-   "order": 34,
+   "order": 37,
    "featured": false,
    "img": {
     "thumb": {
@@ -1091,7 +1172,7 @@
    "name": "شوكولا نسكفي مرة",
    "name_en": null,
    "category": "chocolate",
-   "order": 35,
+   "order": 38,
    "featured": false,
    "img": {
     "thumb": {
@@ -1118,7 +1199,7 @@
    "name": "شوكولا هال مرة",
    "name_en": null,
    "category": "chocolate",
-   "order": 36,
+   "order": 39,
    "featured": false,
    "img": {
     "thumb": {
@@ -1145,7 +1226,7 @@
    "name": "شوكولا هال حلوة",
    "name_en": null,
    "category": "chocolate",
-   "order": 37,
+   "order": 40,
    "featured": false,
    "img": {
     "thumb": {
@@ -1168,38 +1249,11 @@
    "extra": []
   },
   {
-   "id": "CHOC-011",
-   "name": "فريرو",
-   "name_en": null,
-   "category": "chocolate",
-   "order": 38,
-   "featured": false,
-   "img": {
-    "thumb": {
-     "jpg": "assets/img/products/thumb/CHOC-011.jpg",
-     "webp": "assets/img/products/thumb/CHOC-011.webp",
-     "avif": "assets/img/products/thumb/CHOC-011.avif"
-    },
-    "web": {
-     "jpg": "assets/img/products/web/CHOC-011.jpg",
-     "webp": "assets/img/products/web/CHOC-011.webp",
-     "avif": "assets/img/products/web/CHOC-011.avif"
-    },
-    "mid": {
-     "avif": "assets/img/products/mid/CHOC-011.avif",
-     "webp": "assets/img/products/mid/CHOC-011.webp"
-    }
-   },
-   "gallery": [],
-   "fields": {},
-   "extra": []
-  },
-  {
    "id": "CHOC-006",
    "name": "شوكولا فريز مرة",
    "name_en": null,
    "category": "chocolate",
-   "order": 39,
+   "order": 41,
    "featured": false,
    "img": {
     "thumb": {
@@ -1226,7 +1280,7 @@
    "name": "شوكولا تويكس",
    "name_en": null,
    "category": "chocolate",
-   "order": 40,
+   "order": 42,
    "featured": false,
    "img": {
     "thumb": {
@@ -1249,38 +1303,11 @@
    "extra": []
   },
   {
-   "id": "CHOC-017",
-   "name": "شوكولا كريمة بندق",
-   "name_en": null,
-   "category": "chocolate",
-   "order": 41,
-   "featured": false,
-   "img": {
-    "thumb": {
-     "jpg": "assets/img/products/thumb/CHOC-017.jpg",
-     "webp": "assets/img/products/thumb/CHOC-017.webp",
-     "avif": "assets/img/products/thumb/CHOC-017.avif"
-    },
-    "web": {
-     "jpg": "assets/img/products/web/CHOC-017.jpg",
-     "webp": "assets/img/products/web/CHOC-017.webp",
-     "avif": "assets/img/products/web/CHOC-017.avif"
-    },
-    "mid": {
-     "avif": "assets/img/products/mid/CHOC-017.avif",
-     "webp": "assets/img/products/mid/CHOC-017.webp"
-    }
-   },
-   "gallery": [],
-   "fields": {},
-   "extra": []
-  },
-  {
    "id": "CHOC-044",
    "name": "شوكولا بالبوظة",
    "name_en": null,
    "category": "chocolate",
-   "order": 42,
+   "order": 43,
    "featured": false,
    "img": {
     "thumb": {
@@ -1307,7 +1334,7 @@
    "name": "تمر مغطس",
    "name_en": null,
    "category": "chocolate",
-   "order": 43,
+   "order": 44,
    "featured": false,
    "img": {
     "thumb": {
