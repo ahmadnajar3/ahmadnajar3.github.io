@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27 15:39",
+ "generated": "2026-12-27 15:46",
  "brand": {
   "name": "Honey",
   "name_caps": "HONEY",
@@ -3118,7 +3118,7 @@
  ],
  "catalogs": [
   {
-   "v": "c1582612a0",
+   "v": "f1c387037a",
    "id": "honey-catalog",
    "title": "كتالوج منتجات HONEY",
    "subtitle": "Chocolate · Pastries · Arabic Sweets",
@@ -3130,16 +3130,16 @@
     "section-4",
     "section-5"
    ],
-   "pages": 63,
-   "products": 107,
-   "mb": 7.74,
+   "pages": 64,
+   "products": 108,
+   "mb": 7.77,
    "href": "catalogs/Honey-Catalog.pdf",
    "file_name": "Honey-Catalog.pdf",
    "cover": "catalogs/honey-catalog-cover.jpg",
-   "built": "2026-12-27 14:20"
+   "built": "2026-12-27 15:45"
   },
   {
-   "v": "46a65ef95f",
+   "v": "26d2fbd4e8",
    "id": "honey-arabic-sweets",
    "title": "كتالوج الحلو العربي",
    "subtitle": "Arabic Sweets Collection",
@@ -3153,10 +3153,10 @@
    "href": "catalogs/Honey-Arabic-Sweets.pdf",
    "file_name": "Honey-Arabic-Sweets.pdf",
    "cover": "catalogs/honey-arabic-sweets-cover.jpg",
-   "built": "2026-12-27 14:17"
+   "built": "2026-12-27 15:44"
   },
   {
-   "v": "7e8a11be09",
+   "v": "94ee1fe005",
    "id": "honey-chocolate",
    "title": "كتالوج الشوكولا",
    "subtitle": "Chocolate Collection",
@@ -3164,16 +3164,16 @@
    "categories": [
     "chocolate"
    ],
-   "pages": 25,
-   "products": 42,
-   "mb": 2.74,
+   "pages": 26,
+   "products": 43,
+   "mb": 2.77,
    "href": "catalogs/Honey-Chocolate.pdf",
    "file_name": "Honey-Chocolate.pdf",
    "cover": "catalogs/honey-chocolate-cover.jpg",
-   "built": "2026-12-27 14:20"
+   "built": "2026-12-27 15:45"
   },
   {
-   "v": "762d5ee8e7",
+   "v": "abdc8001c6",
    "id": "honey-pastries",
    "title": "كتالوج المعجنات",
    "subtitle": "Pastries Collection",
@@ -3187,10 +3187,10 @@
    "href": "catalogs/Honey-Pastries.pdf",
    "file_name": "Honey-Pastries.pdf",
    "cover": "catalogs/honey-pastries-cover.jpg",
-   "built": "2026-12-27 14:20"
+   "built": "2026-12-27 15:45"
   },
   {
-   "v": "c5dfb330d5",
+   "v": "a37fe90331",
    "id": "honey-section-4",
    "title": "كتالوج ضيافة",
    "subtitle": "",
@@ -3204,10 +3204,10 @@
    "href": "catalogs/Honey-Section-4.pdf",
    "file_name": "Honey-Section-4.pdf",
    "cover": "catalogs/honey-section-4-cover.jpg",
-   "built": "2026-12-27 14:21"
+   "built": "2026-12-27 15:45"
   },
   {
-   "v": "b445cac40e",
+   "v": "db59885853",
    "id": "honey-section-5",
    "title": "كتالوج الكاتو",
    "subtitle": "",
@@ -3221,7 +3221,7 @@
    "href": "catalogs/Honey-Section-5.pdf",
    "file_name": "Honey-Section-5.pdf",
    "cover": "catalogs/honey-section-5-cover.jpg",
-   "built": "2026-12-27 14:21"
+   "built": "2026-12-27 15:46"
   }
  ]
 }
