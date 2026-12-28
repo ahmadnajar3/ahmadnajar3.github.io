@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 13:22",
+ "generated": "2026-12-28 13:38",
  "brand": {
   "name": "Honey",
   "name_caps": "HONEY",
@@ -2064,7 +2064,7 @@
   },
   {
    "id": "SEC-020",
-   "name": "8385",
+   "name": "راحة مربعة 5*5",
    "name_en": null,
    "category": "section-4",
    "order": 1,
@@ -2280,7 +2280,7 @@
   },
   {
    "id": "SEC-021",
-   "name": "8387",
+   "name": "راحة اصبعة موجهة",
    "name_en": null,
    "category": "section-4",
    "order": 9,
