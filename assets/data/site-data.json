@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27 15:46",
+ "generated": "2026-12-28 13:18",
  "brand": {
   "name": "Honey",
   "name_caps": "HONEY",
@@ -125,7 +125,7 @@
    "name_en": "",
    "sort": 4,
    "description": "جميع انوع الراحة",
-   "count": 18,
+   "count": 24,
    "cover": "SEC-008",
    "catalog": "honey-section-4"
   },
@@ -2063,26 +2063,26 @@
    "extra": []
   },
   {
-   "id": "SEC-001",
-   "name": "راحة موجهة",
+   "id": "SEC-020",
+   "name": "8385",
    "name_en": null,
    "category": "section-4",
    "order": 1,
    "featured": false,
    "img": {
     "thumb": {
-     "jpg": "assets/img/products/thumb/SEC-001.jpg",
-     "webp": "assets/img/products/thumb/SEC-001.webp",
-     "avif": "assets/img/products/thumb/SEC-001.avif"
+     "jpg": "assets/img/products/thumb/SEC-020.jpg",
+     "webp": "assets/img/products/thumb/SEC-020.webp",
+     "avif": "assets/img/products/thumb/SEC-020.avif"
     },
     "web": {
-     "jpg": "assets/img/products/web/SEC-001.jpg",
-     "webp": "assets/img/products/web/SEC-001.webp",
-     "avif": "assets/img/products/web/SEC-001.avif"
+     "jpg": "assets/img/products/web/SEC-020.jpg",
+     "webp": "assets/img/products/web/SEC-020.webp",
+     "avif": "assets/img/products/web/SEC-020.avif"
     },
     "mid": {
-     "avif": "assets/img/products/mid/SEC-001.avif",
-     "webp": "assets/img/products/mid/SEC-001.webp"
+     "avif": "assets/img/products/mid/SEC-020.avif",
+     "webp": "assets/img/products/mid/SEC-020.webp"
     }
    },
    "gallery": [],
@@ -2090,26 +2090,80 @@
    "extra": []
   },
   {
-   "id": "SEC-003",
-   "name": "راحة ساعة",
+   "id": "SEC-024",
+   "name": "راحة ملوكية طويلة",
+   "name_en": null,
+   "category": "section-4",
+   "order": 2,
+   "featured": false,
+   "img": {
+    "thumb": {
+     "jpg": "assets/img/products/thumb/SEC-024.jpg",
+     "webp": "assets/img/products/thumb/SEC-024.webp",
+     "avif": "assets/img/products/thumb/SEC-024.avif"
+    },
+    "web": {
+     "jpg": "assets/img/products/web/SEC-024.jpg",
+     "webp": "assets/img/products/web/SEC-024.webp",
+     "avif": "assets/img/products/web/SEC-024.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/SEC-024.avif",
+     "webp": "assets/img/products/mid/SEC-024.webp"
+    }
+   },
+   "gallery": [],
+   "fields": {},
+   "extra": []
+  },
+  {
+   "id": "SEC-025",
+   "name": "راحة ملوكية قصيرة",
    "name_en": null,
    "category": "section-4",
    "order": 3,
    "featured": false,
    "img": {
     "thumb": {
-     "jpg": "assets/img/products/thumb/SEC-003.jpg",
-     "webp": "assets/img/products/thumb/SEC-003.webp",
-     "avif": "assets/img/products/thumb/SEC-003.avif"
+     "jpg": "assets/img/products/thumb/SEC-025.jpg",
+     "webp": "assets/img/products/thumb/SEC-025.webp",
+     "avif": "assets/img/products/thumb/SEC-025.avif"
     },
     "web": {
-     "jpg": "assets/img/products/web/SEC-003.jpg",
-     "webp": "assets/img/products/web/SEC-003.webp",
-     "avif": "assets/img/products/web/SEC-003.avif"
+     "jpg": "assets/img/products/web/SEC-025.jpg",
+     "webp": "assets/img/products/web/SEC-025.webp",
+     "avif": "assets/img/products/web/SEC-025.avif"
     },
     "mid": {
-     "avif": "assets/img/products/mid/SEC-003.avif",
-     "webp": "assets/img/products/mid/SEC-003.webp"
+     "avif": "assets/img/products/mid/SEC-025.avif",
+     "webp": "assets/img/products/mid/SEC-025.webp"
+    }
+   },
+   "gallery": [],
+   "fields": {},
+   "extra": []
+  },
+  {
+   "id": "SEC-022",
+   "name": "راحة مطب",
+   "name_en": null,
+   "category": "section-4",
+   "order": 4,
+   "featured": false,
+   "img": {
+    "thumb": {
+     "jpg": "assets/img/products/thumb/SEC-022.jpg",
+     "webp": "assets/img/products/thumb/SEC-022.webp",
+     "avif": "assets/img/products/thumb/SEC-022.avif"
+    },
+    "web": {
+     "jpg": "assets/img/products/web/SEC-022.jpg",
+     "webp": "assets/img/products/web/SEC-022.webp",
+     "avif": "assets/img/products/web/SEC-022.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/SEC-022.avif",
+     "webp": "assets/img/products/mid/SEC-022.webp"
     }
    },
    "gallery": [],
@@ -2118,10 +2172,10 @@
   },
   {
    "id": "SEC-004",
-   "name": "راحة مستطيلة",
+   "name": "راحة كبريتة موجهة طرفين",
    "name_en": null,
    "category": "section-4",
-   "order": 4,
+   "order": 5,
    "featured": false,
    "img": {
     "thumb": {
@@ -2144,11 +2198,38 @@
    "extra": []
   },
   {
-   "id": "SEC-005",
-   "name": "راحة مربعة",
+   "id": "SEC-001",
+   "name": "راحة كبريتة موجهة طرف",
    "name_en": null,
    "category": "section-4",
-   "order": 5,
+   "order": 6,
+   "featured": false,
+   "img": {
+    "thumb": {
+     "jpg": "assets/img/products/thumb/SEC-001.jpg",
+     "webp": "assets/img/products/thumb/SEC-001.webp",
+     "avif": "assets/img/products/thumb/SEC-001.avif"
+    },
+    "web": {
+     "jpg": "assets/img/products/web/SEC-001.jpg",
+     "webp": "assets/img/products/web/SEC-001.webp",
+     "avif": "assets/img/products/web/SEC-001.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/SEC-001.avif",
+     "webp": "assets/img/products/mid/SEC-001.webp"
+    }
+   },
+   "gallery": [],
+   "fields": {},
+   "extra": []
+  },
+  {
+   "id": "SEC-005",
+   "name": "راحة مربعة موجهة طرفين",
+   "name_en": null,
+   "category": "section-4",
+   "order": 7,
    "featured": false,
    "img": {
     "thumb": {
@@ -2171,11 +2252,65 @@
    "extra": []
   },
   {
+   "id": "SEC-003",
+   "name": "راحة مربعة موجهة طرف",
+   "name_en": null,
+   "category": "section-4",
+   "order": 8,
+   "featured": false,
+   "img": {
+    "thumb": {
+     "jpg": "assets/img/products/thumb/SEC-003.jpg",
+     "webp": "assets/img/products/thumb/SEC-003.webp",
+     "avif": "assets/img/products/thumb/SEC-003.avif"
+    },
+    "web": {
+     "jpg": "assets/img/products/web/SEC-003.jpg",
+     "webp": "assets/img/products/web/SEC-003.webp",
+     "avif": "assets/img/products/web/SEC-003.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/SEC-003.avif",
+     "webp": "assets/img/products/mid/SEC-003.webp"
+    }
+   },
+   "gallery": [],
+   "fields": {},
+   "extra": []
+  },
+  {
+   "id": "SEC-021",
+   "name": "8387",
+   "name_en": null,
+   "category": "section-4",
+   "order": 9,
+   "featured": false,
+   "img": {
+    "thumb": {
+     "jpg": "assets/img/products/thumb/SEC-021.jpg",
+     "webp": "assets/img/products/thumb/SEC-021.webp",
+     "avif": "assets/img/products/thumb/SEC-021.avif"
+    },
+    "web": {
+     "jpg": "assets/img/products/web/SEC-021.jpg",
+     "webp": "assets/img/products/web/SEC-021.webp",
+     "avif": "assets/img/products/web/SEC-021.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/SEC-021.avif",
+     "webp": "assets/img/products/mid/SEC-021.webp"
+    }
+   },
+   "gallery": [],
+   "fields": {},
+   "extra": []
+  },
+  {
    "id": "SEC-006",
    "name": "نوغا",
    "name_en": null,
    "category": "section-4",
-   "order": 6,
+   "order": 10,
    "featured": false,
    "img": {
     "thumb": {
@@ -2198,26 +2333,26 @@
    "extra": []
   },
   {
-   "id": "SEC-007",
-   "name": "راحة بالرمان المجفف",
+   "id": "SEC-023",
+   "name": "من وسلوى موجه",
    "name_en": null,
    "category": "section-4",
-   "order": 7,
+   "order": 11,
    "featured": false,
    "img": {
     "thumb": {
-     "jpg": "assets/img/products/thumb/SEC-007.jpg",
-     "webp": "assets/img/products/thumb/SEC-007.webp",
-     "avif": "assets/img/products/thumb/SEC-007.avif"
+     "jpg": "assets/img/products/thumb/SEC-023.jpg",
+     "webp": "assets/img/products/thumb/SEC-023.webp",
+     "avif": "assets/img/products/thumb/SEC-023.avif"
     },
     "web": {
-     "jpg": "assets/img/products/web/SEC-007.jpg",
-     "webp": "assets/img/products/web/SEC-007.webp",
-     "avif": "assets/img/products/web/SEC-007.avif"
+     "jpg": "assets/img/products/web/SEC-023.jpg",
+     "webp": "assets/img/products/web/SEC-023.webp",
+     "avif": "assets/img/products/web/SEC-023.avif"
     },
     "mid": {
-     "avif": "assets/img/products/mid/SEC-007.avif",
-     "webp": "assets/img/products/mid/SEC-007.webp"
+     "avif": "assets/img/products/mid/SEC-023.avif",
+     "webp": "assets/img/products/mid/SEC-023.webp"
     }
    },
    "gallery": [],
@@ -2229,7 +2364,7 @@
    "name": "مَنّ وسلوى",
    "name_en": null,
    "category": "section-4",
-   "order": 8,
+   "order": 12,
    "featured": false,
    "img": {
     "thumb": {
@@ -2252,11 +2387,38 @@
    "extra": []
   },
   {
+   "id": "SEC-007",
+   "name": "راحة بالرمان المجفف",
+   "name_en": null,
+   "category": "section-4",
+   "order": 13,
+   "featured": false,
+   "img": {
+    "thumb": {
+     "jpg": "assets/img/products/thumb/SEC-007.jpg",
+     "webp": "assets/img/products/thumb/SEC-007.webp",
+     "avif": "assets/img/products/thumb/SEC-007.avif"
+    },
+    "web": {
+     "jpg": "assets/img/products/web/SEC-007.jpg",
+     "webp": "assets/img/products/web/SEC-007.webp",
+     "avif": "assets/img/products/web/SEC-007.avif"
+    },
+    "mid": {
+     "avif": "assets/img/products/mid/SEC-007.avif",
+     "webp": "assets/img/products/mid/SEC-007.webp"
+    }
+   },
+   "gallery": [],
+   "fields": {},
+   "extra": []
+  },
+  {
    "id": "SEC-009",
    "name": "راحة بالورد",
    "name_en": null,
    "category": "section-4",
-   "order": 9,
+   "order": 14,
    "featured": false,
    "img": {
     "thumb": {
@@ -2283,7 +2445,7 @@
    "name": "راحة بالكركديه",
    "name_en": null,
    "category": "section-4",
-   "order": 10,
+   "order": 15,
    "featured": false,
    "img": {
     "thumb": {
@@ -2310,7 +2472,7 @@
    "name": "راحة بالفواكه",
    "name_en": null,
    "category": "section-4",
-   "order": 11,
+   "order": 16,
    "featured": false,
    "img": {
     "thumb": {
@@ -2337,7 +2499,7 @@
    "name": "راحة بالتفاح",
    "name_en": null,
    "category": "section-4",
-   "order": 12,
+   "order": 17,
    "featured": false,
    "img": {
     "thumb": {
@@ -2364,7 +2526,7 @@
    "name": "هريسة لوز فواكه",
    "name_en": null,
    "category": "section-4",
-   "order": 13,
+   "order": 18,
    "featured": false,
    "img": {
     "thumb": {
@@ -2391,7 +2553,7 @@
    "name": "هريسة لوز سوارة",
    "name_en": null,
    "category": "section-4",
-   "order": 14,
+   "order": 19,
    "featured": false,
    "img": {
     "thumb": {
@@ -2418,7 +2580,7 @@
    "name": "هربسة لوز كروصان",
    "name_en": null,
    "category": "section-4",
-   "order": 15,
+   "order": 20,
    "featured": false,
    "img": {
     "thumb": {
@@ -2445,7 +2607,7 @@
    "name": "هريسة لوز فواكه",
    "name_en": null,
    "category": "section-4",
-   "order": 16,
+   "order": 21,
    "featured": false,
    "img": {
     "thumb": {
@@ -2472,7 +2634,7 @@
    "name": "هريسة لوز فواكه",
    "name_en": null,
    "category": "section-4",
-   "order": 17,
+   "order": 22,
    "featured": false,
    "img": {
     "thumb": {
@@ -2499,7 +2661,7 @@
    "name": "هريسة لوز فواكه",
    "name_en": null,
    "category": "section-4",
-   "order": 18,
+   "order": 23,
    "featured": false,
    "img": {
     "thumb": {
@@ -2526,7 +2688,7 @@
    "name": "هريسة لوز فواكه",
    "name_en": null,
    "category": "section-4",
-   "order": 19,
+   "order": 24,
    "featured": false,
    "img": {
     "thumb": {
